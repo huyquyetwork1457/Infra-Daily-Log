@@ -1,0 +1,2 @@
+- Ngay 2026-01-22, hom nay he thong on hon, co ve Natcom Airtime va Natcom VM bi loi 1 chut nhung it hon hom qua
+- Khong fix dc rancher nua, chuyen sang choi he terminal :D
